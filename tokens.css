@@ -1,0 +1,91 @@
+/* ==========================================================================
+   ROASTCRAFT CO. — 3-Layer Design Token Architecture
+   Soft Typography: Nimbus Roman (Headings) + TeX Gyre Adventor (Body & UI)
+   ========================================================================== */
+
+:root {
+  /* Layer 1: Primitive Scale & Motion */
+  --font-display: 'Nimbus Roman', Georgia, serif;
+  --font-body: 'TeX Gyre Adventor', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.78rem;
+  --text-sm: 0.89rem;
+  --text-base: 0.99rem;
+  --text-lg: 1.12rem;
+  --text-xl: clamp(1.38rem, 1.15rem + 0.8vw, 1.85rem);
+  --text-2xl: clamp(1.94rem, 1.48rem + 1.6vw, 2.8rem);
+  --text-hero: clamp(2.35rem, 1.7rem + 2.4vw, 3.7rem);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --container-max: 1180px;
+  --ease-roast: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 340ms;
+  --dur-slow: 740ms;
+
+  /* Layer 2: Default Theme (Oat Parchment — Warm Roastery Light) */
+  --bg: #FAF6F0;
+  --bg-subtle: #F1E9DD;
+  --surface: #FFFDF9;
+  --ink: #2B211A;
+  --ink-muted: #5F5045;
+  --ink-soft: #7E6E62;
+  --accent: #A8582C;
+  --accent-hover: #8C4620;
+  --accent-fg: #FFFBF6;
+  --accent-soft: rgba(168, 88, 44, 0.12);
+  --leaf: #5C6E58;
+  --leaf-soft: rgba(92, 110, 88, 0.13);
+  --border: rgba(43, 33, 26, 0.12);
+  --border-strong: rgba(43, 33, 26, 0.24);
+  --shadow-soft: 0 12px 32px rgba(43, 33, 26, 0.06);
+  --shadow-card: 0 18px 42px rgba(43, 33, 26, 0.09);
+  --veil-bg: #F5ECE0;
+  --focus-ring: 0 0 0 3px rgba(168, 88, 44, 0.36);
+}
+
+[data-theme="roasted-kraft"] {
+  --bg: #F1E8DC;
+  --bg-subtle: #E6DACB;
+  --surface: #FAF5EE;
+  --ink: #2C2017;
+  --ink-muted: #5D4B3D;
+  --ink-soft: #7C6858;
+  --accent: #8C4722;
+  --accent-hover: #713718;
+  --accent-fg: #FFFBF6;
+  --accent-soft: rgba(140, 71, 34, 0.13);
+  --leaf: #51634E;
+  --leaf-soft: rgba(81, 99, 78, 0.14);
+  --border: rgba(44, 32, 23, 0.14);
+  --border-strong: rgba(44, 32, 23, 0.26);
+  --shadow-soft: 0 12px 32px rgba(44, 32, 23, 0.07);
+  --shadow-card: 0 18px 42px rgba(44, 32, 23, 0.1);
+  --veil-bg: #EAE0D2;
+  --focus-ring: 0 0 0 3px rgba(140, 71, 34, 0.36);
+}
+
+[data-theme="espresso-roast"] {
+  --bg: #1A1512;
+  --bg-subtle: #231C18;
+  --surface: #251E1A;
+  --ink: #F4ECE2;
+  --ink-muted: #CFC2B5;
+  --ink-soft: #A7988A;
+  --accent: #DF9462;
+  --accent-hover: #EAA87B;
+  --accent-fg: #1C140F;
+  --accent-soft: rgba(223, 148, 98, 0.16);
+  --leaf: #96B091;
+  --leaf-soft: rgba(150, 176, 145, 0.16);
+  --border: rgba(244, 236, 226, 0.12);
+  --border-strong: rgba(244, 236, 226, 0.24);
+  --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.38);
+  --shadow-card: 0 18px 46px rgba(0, 0, 0, 0.46);
+  --veil-bg: #1E1815;
+  --focus-ring: 0 0 0 3px rgba(223, 148, 98, 0.42);
+}
